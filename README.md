@@ -91,6 +91,26 @@ When a plan ends, Outlinedesk becomes read-only. Your projects still open and ex
 
 To buy, email atharva.patil.cg@gmail.com with the plan you want. You pay by UPI and the licence key arrives by email.
 
+## Common questions
+
+### How does a licence key end?
+
+Every paid key has an end date inside it, and the app reads it on your own computer. After a short grace period the app is read-only. Your projects still open and export.
+
+### Can a key be withdrawn?
+
+Yes, if it was refunded, replaced or misused. The list of withdrawn keys reaches the app through the update check.
+
+### I have a new computer. Do I need a new key?
+
+No. Install the app and paste the same key.
+
+### Does it need internet?
+
+No. The only network use is the optional update check.
+
+[All questions and answers](guides/FAQ.md)
+
 ## Privacy
 
 Project data stays on your computer. There is no telemetry and no account. The only network use is the optional update check, which you can turn off in Settings. Your licence key is checked on your own computer. The free trial keeps two dates on the computer and nothing about you.
