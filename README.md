@@ -13,7 +13,7 @@ Get the files from the [Releases page](../../releases).
 | System | File | Notes |
 |---|---|---|
 | Windows 10 and 11, 64-bit | `Outlinedesk-Setup-1.6.0.exe` | Installs for your user only, no administrator rights needed |
-| Linux, x86-64 | `Outlinedesk-1.6.0.AppImage` | Make it executable, then run it |
+| Linux, x86-64 | Returns with 1.6.1 | The 1.6.0 AppImage did not start and has been removed |
 
 Each release lists a SHA-256 checksum for every file. Compare it with your download before you run it. On Windows, `Get-FileHash .\Outlinedesk-Setup-1.6.0.exe` prints the value.
 
