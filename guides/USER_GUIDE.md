@@ -69,7 +69,7 @@ Give a card a duration (whole working days) and optionally a start no earlier th
 
 Select a card and use Files & scenes in the inspector to attach the files its work lives in (a `.blend`, `.ma`, `.nk`, `.psd`…). Each file can be shown in your file manager, its path copied, or detached. Attached files appear in the CSV, JSON and Markdown exports.
 
-The add-ons in the `integrations` folder bring Outlinedesk into your DCC: they show the task for the open scene and the tasks ready to start, set Start / Blocked / Done, link the open file, add notes, and jump to the card in Outlinedesk. Everything happens over Outlinedesk's local pipe on your computer; Live MCP must be on. Install steps and honest test status: `integrations/README.md`.
+The [add-ons](../docs/files/outlinedesk-addons.zip) bring Outlinedesk into your DCC: they show the task for the open scene and the tasks ready to start, set Start / Blocked / Done, link the open file, add notes, and jump to the card in Outlinedesk. Everything happens over Outlinedesk's local pipe on your computer; Live MCP must be on. Install steps and honest test status are in the README inside the download.
 
 ## 6. Present mode
 

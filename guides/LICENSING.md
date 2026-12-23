@@ -2,7 +2,7 @@
 
 ## Trial
 
-Every copy starts with a 27-day trial of all features. You do not need to register or give an email address. The trial days left appear at the bottom left of the window and on Settings, Licence.
+Every computer gets one 27-day trial of all features. Reinstalling does not start it again. You do not need to register or give an email address. The trial days left appear at the bottom left of the window and on Settings, Licence.
 
 ## Buying and activating
 
@@ -45,4 +45,4 @@ If a key is refunded or misused, it is added to a signed revocation list. The li
 
 ## Studios with many computers
 
-A studio can put one key in a policy file for every computer, so nobody has to paste it. Ask by email for the deployment kit.
+A studio can add the key to every computer with a script, so nobody has to paste it. See [After you buy](AFTER_BUYING.md). For a locked policy file that also sets an internal update folder, ask by email.

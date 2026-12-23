@@ -6,7 +6,7 @@ Where is my data? In your project file or team folder on your storage. We never 
 
 What happens when my plan ends? There is a short grace period, then the app becomes read-only: projects still open and export. A new key unlocks editing.
 
-Can several people work on one project? Yes, with a team folder on shared storage. See TEAM_FOLDERS.md.
+Can several people work on one project? Yes, with a team folder on shared storage. See [Sharing a project with a team](TEAM_FOLDERS.md).
 
 Does it replace Excel? It reads and writes Excel files, adds your own columns and formulas, and adds what sheets cannot do: schedule engine, dependencies, history, merging, reports.
 

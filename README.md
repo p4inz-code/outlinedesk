@@ -1,38 +1,77 @@
-# Outlinedesk
+<p align="center"><img src="docs/readme/banner.png" width="100%" alt="Outlinedesk. Production planning for animation, VFX and game studios, on your own disks. Windows and Linux. Works offline."></p>
 
-Outlinedesk is a desktop production planner for animation, VFX and game studios. You lay out sequences, shots and tasks, set which work depends on which, and the app works out dates, progress, the critical path and risks for you. The project is one file on your own computer or shared drive. The app never uploads it.
+<p align="center">
+  <a href="../../releases"><img alt="Latest version" src="https://img.shields.io/github/v/release/p4inz-code/outlinedesk?include_prereleases&style=flat-square&label=version&color=14161a"></a>
+  <a href="#download"><img alt="Windows and Linux" src="https://img.shields.io/badge/runs_on-Windows_%7C_Linux-14161a?style=flat-square"></a>
+  <a href="https://p4inz-code.github.io/outlinedesk/download.html"><img alt="Free 27 day trial" src="https://img.shields.io/badge/free_trial-27_days-ffd21e?style=flat-square"></a>
+  <a href="#privacy"><img alt="Works offline" src="https://img.shields.io/badge/works-offline-14161a?style=flat-square"></a>
+</p>
 
-This repository is where you download Outlinedesk, read the guides and follow releases. The source code is private.
+<p align="center">
+  <a href="https://p4inz-code.github.io/outlinedesk/download.html">Download</a> ·
+  <a href="https://p4inz-code.github.io/outlinedesk/">Website</a> ·
+  <a href="https://p4inz-code.github.io/outlinedesk/docs.html">Guides</a> ·
+  <a href="https://p4inz-code.github.io/outlinedesk/pricing.html">Pricing</a> ·
+  <a href="CHANGELOG.md">Release notes</a>
+</p>
 
-Current version: 1.6.0, a release candidate for Windows and Linux. macOS is not supported.
+Outlinedesk is a desktop production planner for animation, VFX and game studios. You lay out sequences, shots and tasks and say which work waits for which. It works out the dates and shows you what is late or blocked.
+
+Your project is one file on your own computer or shared drive. The app never uploads it. This repository is where you download Outlinedesk and read the guides. The source code is private.
+
+<p align="center">
+  <img src="docs/readme/views.gif" width="100%" alt="The same sample project as a graph, a table, a board, a timeline, a status grid and a home page.">
+  <br><sub>One sample project in the graph, table, board, timeline, status grid and home page.</sub>
+</p>
+
+## Why studios pick it
+
+When a shot slips, you need to know what else just moved. Change one length and every card that waits for it gets a new date.
+
+There is no server to set up. A team shares a folder, each person writes their own log, and the app merges them. Clashes are listed for you to settle, and nothing is silently overwritten.
+
+One price covers the studio. 25 seats cost ₹43,999 a year, about ₹147 a person each month. If you stop paying, your projects still open and export to Excel, CSV, Markdown or JSON.
+
+<table>
+<tr>
+<td width="50%" align="center"><img src="docs/img/hd/timeline-light-1400.jpg" alt="Timeline view of a short film with shots and tasks as bars"><br><sub>Timeline</sub></td>
+<td width="50%" align="center"><img src="docs/img/hd/grid-light-1400.jpg" alt="Status grid with one row per shot and one column per task"><br><sub>Status grid, one row per shot</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="docs/img/hd/board-dark-1400.jpg" alt="Board view in the dark theme"><br><sub>Board, dark theme</sub></td>
+<td width="50%" align="center"><img src="docs/img/hd/workload-dark-1400.jpg" alt="Workload per person in the dark theme"><br><sub>Who has too much this week</sub></td>
+</tr>
+</table>
 
 ## Download
 
-Get the files from the [Releases page](../../releases).
+Get the files from the [Releases page](../../releases). You do not need a GitHub account.
 
-| System | File | Notes |
+| Version | System | File |
 |---|---|---|
-| Windows 10 and 11, 64-bit | `Outlinedesk-Setup-1.6.0.exe` | Installs for your user only, no administrator rights needed |
-| Linux, x86-64 | Returns with 1.6.1 | The 1.6.0 AppImage did not start and has been removed |
+| 1.6.0, release candidate | Windows 10 and 11, 64-bit | `Outlinedesk-Setup-1.6.0.exe` |
+| 1.6.1, beta for testing | Windows 10 and 11, 64-bit | `Outlinedesk-Setup-1.6.1.exe` |
+| 1.6.1, beta for testing | Linux, x86-64 | `Outlinedesk-1.6.1.AppImage` |
+
+The installer needs no administrator rights. macOS is not supported.
 
 Each release lists a SHA-256 checksum for every file. Compare it with your download before you run it. On Windows, `Get-FileHash .\Outlinedesk-Setup-1.6.0.exe` prints the value.
 
-The installers are not code-signed yet. Windows SmartScreen may say the publisher is unknown. Choose "More info", then "Run anyway". We plan to sign the installers when the project can pay for a certificate.
+The installers are not code-signed yet, so Windows may say the publisher is unknown. Choose "More info", then "Run anyway".
 
 ## What it does
 
-- Four ways to see one plan: a graph, a table, a board and a timeline, plus a status grid with one row per shot and one column per task.
-- Dependencies, a working calendar with holiday packs, a critical path, baselines, and dates that move when a duration or dependency changes.
-- Custom columns and formulas, paste from Excel, and Excel and CSV import and export.
-- Local automation rules such as "when Layout is approved, mark Animation ready", plus checklists and handoffs between departments.
-- A Home page with progress, late cards, risks, a forecast and workload per person, and one-click reports.
-- Sharing through a folder. Each person writes their own log and the app merges them. It works on a network drive or inside a git or Perforce style sync. Conflicts are listed and nothing is silently overwritten.
-- Autosave, versions, backups and a recovery area.
-- A Blender add-on. Other tools do not have plugins yet.
+It shows one plan as a graph, table, board, timeline or status grid. It has dependencies, a working calendar with holiday packs, a critical path and baselines.
 
-Outlinedesk does not store assets, play review video or track time. It links to files and notices when they change.
+You can add your own columns and formulas, paste from Excel, and import or export Excel and CSV. Rules such as "when Layout is approved, mark Animation ready" run on your computer, along with checklists and handoffs between departments.
 
-## Price
+A home page shows progress, late cards, risks, a forecast and workload per person. Autosave, versions, backups and a recovery area look after your work.
+
+There is a Blender add-on. Add-ons for Maya, Nuke and Houdini are included in the [same download](https://p4inz-code.github.io/outlinedesk/files/outlinedesk-addons.zip) but have not been tested yet.
+
+Outlinedesk does not store assets, play review video or track time.
+
+## Prices
 
 Prices are in Indian rupees and stay fixed for the first 12 months after launch. Every plan starts with a free 27-day trial of everything, and the first payment has a 14-day refund.
 
@@ -48,33 +87,33 @@ Prices are in Indian rupees and stay fixed for the first 12 months after launch.
 
 Extra seats cost 250 a month on any plan. Email support is free for your first year. After that it is an optional add-on. Customers who start in the first year keep their price for 24 months. Setup help and custom work are priced separately, so ask.
 
-When a plan ends, Outlinedesk becomes read-only. Your projects still open and export, and nothing is deleted. See [how licences work](guides/LICENSING.md).
+When a plan ends, Outlinedesk becomes read-only. Your projects still open and export, and nothing is deleted. See [how licences work](guides/LICENSING.md). The [step by step guide for after you buy](https://p4inz-code.github.io/outlinedesk/after-buying.html) covers setting up a whole team.
 
 To buy, email atharva.patil.cg@gmail.com with the plan you want. You pay by UPI and the licence key arrives by email.
 
 ## Privacy
 
-Project data stays on your computer. There is no telemetry and no account. The only network use is the optional update check, and you can turn it off in Settings. Your licence key is checked on your own computer, so activation needs no internet.
+Project data stays on your computer. There is no telemetry and no account. The only network use is the optional update check, which you can turn off in Settings. Your licence key is checked on your own computer. The free trial keeps two dates on the computer and nothing about you.
 
 ## Guides
 
+The [website](https://p4inz-code.github.io/outlinedesk/docs.html) has all of these, and so does this repository.
+
 - [Quick start](guides/QUICK_START.md)
 - [User guide](guides/USER_GUIDE.md)
+- [After you buy](guides/AFTER_BUYING.md)
 - [How licences work](guides/LICENSING.md)
 - [Sharing a project with a team](guides/TEAM_FOLDERS.md)
 - [Using a git shared folder](guides/GIT_SHARED_FOLDER_WORKFLOW.md)
 - [Backups and recovery](guides/RECOVERY.md)
 - [Questions and answers](guides/FAQ.md)
 - [What works today and what does not](guides/WHAT_IS_REAL_TODAY.md)
-- [Release notes](CHANGELOG.md)
 
-The studio deployment kit (a settings policy file, an offline installer bundle, an internal update folder and an IT guide) is not published here. Ask by email and it will be sent.
+The studio deployment kit (a settings policy file, an offline installer bundle, an internal update folder and an IT guide) is sent on request. Ask by email.
 
 ## Help
 
-Email atharva.patil.cg@gmail.com. Settings, Licence has a "Copy support info" button that prepares a short summary for the message. It contains no project content and never the licence key. To report a security problem, read [SECURITY.md](SECURITY.md).
-
-Website: https://atharvapatil.tech
+Email atharva.patil.cg@gmail.com. Settings, Licence has a "Copy support info" button that prepares a short summary for your message. It contains no project content and never your licence key. To report a security problem, read [SECURITY.md](SECURITY.md).
 
 Outlinedesk is made by Atharva Patil at P4inz Interactive Labs. Copyright P4inz Interactive Labs. All rights reserved.
 

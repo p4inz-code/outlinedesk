@@ -1,5 +1,14 @@
 # Release notes
 
+## 1.6.1, beta, 23 December 2026
+
+- The Linux file starts. The 1.6.0 AppImage did not.
+- "Restart now" installs an update and opens the project you had open.
+- In team projects a new card can no longer take the number of a deleted card.
+- Large projects are much faster to edit.
+- The 27 day trial now belongs to the computer, so reinstalling does not start it again.
+- File has Import a table (CSV or Excel).
+
 ## 1.6.0, release candidate, 2 November 2026
 
 This is the first build meant for outside testers. It runs on Windows 10 and 11 and on Linux (AppImage).
