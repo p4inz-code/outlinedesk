@@ -2,9 +2,9 @@
 
 <p align="center">
   <a href="../../releases"><img alt="Latest version" src="https://img.shields.io/github/v/release/p4inz-code/outlinedesk?include_prereleases&style=flat-square&label=version&color=14161a"></a>
-  <a href="#download"><img alt="Windows and Linux" src="https://img.shields.io/badge/runs_on-Windows_%7C_Linux-14161a?style=flat-square"></a>
-  <a href="https://p4inz-code.github.io/outlinedesk/download.html"><img alt="Free 27 day trial" src="https://img.shields.io/badge/free_trial-27_days-ffd21e?style=flat-square"></a>
-  <a href="#privacy"><img alt="Works offline" src="https://img.shields.io/badge/works-offline-14161a?style=flat-square"></a>
+  <a href="#download"><img alt="Windows and Linux" src="https://img.shields.io/badge/runs_on-Windows_%7C_Linux-14161a?include_prereleases&style=flat-square"></a>
+  <a href="https://p4inz-code.github.io/outlinedesk/download.html"><img alt="Free 27 day trial" src="https://img.shields.io/badge/free_trial-27_days-ffd21e?include_prereleases&style=flat-square"></a>
+  <a href="#privacy"><img alt="Works offline" src="https://img.shields.io/badge/works-offline-14161a?include_prereleases&style=flat-square"></a>
 </p>
 
 <p align="center">
@@ -45,17 +45,18 @@ One price covers the studio. 25 seats cost ₹43,999 a year, about ₹147 a pers
 
 ## Download
 
+The official release is 1 January 2027. Until then the files are a beta.
+
 Get the files from the [Releases page](../../releases). You do not need a GitHub account.
 
 | Version | System | File |
 |---|---|---|
-| 1.6.0, release candidate | Windows 10 and 11, 64-bit | `Outlinedesk-Setup-1.6.0.exe` |
-| 1.6.1, beta for testing | Windows 10 and 11, 64-bit | `Outlinedesk-Setup-1.6.1.exe` |
-| 1.6.1, beta for testing | Linux, x86-64 | `Outlinedesk-1.6.1.AppImage` |
+| 1.6.2, beta | Windows 10 and 11, 64-bit | `Outlinedesk-Setup-1.6.2.exe` |
+| 1.6.2, beta | Linux, x86-64 | `Outlinedesk-1.6.2.AppImage` |
 
 The installer needs no administrator rights. macOS is not supported.
 
-Each release lists a SHA-256 checksum for every file. Compare it with your download before you run it. On Windows, `Get-FileHash .\Outlinedesk-Setup-1.6.0.exe` prints the value.
+Each release lists a SHA-256 checksum for every file. Compare it with your download before you run it. On Windows, `Get-FileHash .\Outlinedesk-Setup-1.6.2.exe` prints the value.
 
 The installers are not code-signed yet, so Windows may say the publisher is unknown. Choose "More info", then "Run anyway".
 

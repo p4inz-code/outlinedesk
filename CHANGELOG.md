@@ -1,5 +1,11 @@
 # Release notes
 
+## 1.6.2, beta, 24 December 2026
+
+- A withdrawn licence key stays withdrawn, even if the app's data folder is deleted.
+- The change list in the app shows only what concerns you.
+- Everything in the 1.6.1 beta, below.
+
 ## 1.6.1, beta, 23 December 2026
 
 - The Linux file starts. The 1.6.0 AppImage did not.

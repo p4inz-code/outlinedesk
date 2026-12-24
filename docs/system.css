@@ -271,3 +271,12 @@ input[type=range]::-moz-range-thumb{width:16px;height:22px;border:3px solid var(
 .prose code{overflow-wrap:anywhere}.prose pre code{overflow-wrap:anywhere}
 .prose blockquote{background:var(--mark);border:2px solid var(--rule);border-radius:3px;padding:14px 18px}
 .prose .sx-scroll .sx-table{min-width:460px}
+
+/* countdown to the official release (home page plate) */
+.count { margin-top: 28px; }
+.count-lab { margin: 0 0 10px; font-weight: 600; }
+.count-grid { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; }
+.count-grid[hidden] { display: none; }
+.count-grid > div { display: flex; flex-direction: column-reverse; align-items: center; min-width: 76px; padding: 10px 12px; border: 2px solid currentColor; border-radius: 10px; }
+.count-grid dt { font-size: .8rem; }
+.count-grid dd { margin: 0; font-size: 2rem; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
