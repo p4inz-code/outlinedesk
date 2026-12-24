@@ -1,5 +1,14 @@
 # Release notes
 
+## 1.6.3, beta, 24 December 2026
+
+- The app has a clearer look. Panels, settings and board columns are separate blocks with stronger edges, and cards carry the colour of their type.
+- High contrast keeps the theme you chose.
+- If a sync tool puts back an older copy of your team log, the missing changes are sent again without a restart.
+- A shared folder that stops answering now shows as not reachable. Before, it could still say "Saved".
+- A damaged settings file is replaced by the last good copy, so your settings are not lost.
+- A window that crashes or does not finish starting reloads by itself, and the open project is not affected.
+
 ## 1.6.2, beta, 24 December 2026
 
 - A withdrawn licence key stays withdrawn, even if the app's data folder is deleted.

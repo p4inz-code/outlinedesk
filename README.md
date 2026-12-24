@@ -51,12 +51,12 @@ Get the files from the [Releases page](../../releases). You do not need a GitHub
 
 | Version | System | File |
 |---|---|---|
-| 1.6.2, beta | Windows 10 and 11, 64-bit | `Outlinedesk-Setup-1.6.2.exe` |
-| 1.6.2, beta | Linux, x86-64 | `Outlinedesk-1.6.2.AppImage` |
+| 1.6.3, beta | Windows 10 and 11, 64-bit | `Outlinedesk-Setup-1.6.3.exe` |
+| 1.6.3, beta | Linux, x86-64 | `Outlinedesk-1.6.3.AppImage` |
 
 The installer needs no administrator rights. macOS is not supported.
 
-Each release lists a SHA-256 checksum for every file. Compare it with your download before you run it. On Windows, `Get-FileHash .\Outlinedesk-Setup-1.6.2.exe` prints the value.
+Each release lists a SHA-256 checksum for every file. Compare it with your download before you run it. On Windows, `Get-FileHash .\Outlinedesk-Setup-1.6.3.exe` prints the value.
 
 The installers are not code-signed yet, so Windows may say the publisher is unknown. Choose "More info", then "Run anyway".
 
