@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and answers
+    url: https://p4inz-code.github.io/outlinedesk/guide-faq.html
+    about: Keys, refunds, seats, new computers and updates.
+  - name: Help with a plan, a key or a payment
+    url: https://p4inz-code.github.io/outlinedesk/support.html
+    about: Please use email for these. Issues are public.

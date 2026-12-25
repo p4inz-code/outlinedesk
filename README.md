@@ -2,9 +2,9 @@
 
 <p align="center">
   <a href="../../releases"><img alt="Latest version" src="https://img.shields.io/github/v/release/p4inz-code/outlinedesk?include_prereleases&style=flat-square&label=version&color=14161a"></a>
-  <a href="#download"><img alt="Windows and Linux" src="https://img.shields.io/badge/runs_on-Windows_%7C_Linux-14161a?include_prereleases&style=flat-square"></a>
-  <a href="https://p4inz-code.github.io/outlinedesk/download.html"><img alt="Free 27 day trial" src="https://img.shields.io/badge/free_trial-27_days-ffd21e?include_prereleases&style=flat-square"></a>
-  <a href="#privacy"><img alt="Works offline" src="https://img.shields.io/badge/works-offline-14161a?include_prereleases&style=flat-square"></a>
+  <a href="#download"><img alt="Windows and Linux" src="https://img.shields.io/badge/runs_on-Windows_%7C_Linux-14161a?style=flat-square"></a>
+  <a href="https://p4inz-code.github.io/outlinedesk/download.html"><img alt="Free 27 day trial" src="https://img.shields.io/badge/free_trial-27_days-ffd21e?style=flat-square"></a>
+  <a href="#privacy"><img alt="Works offline" src="https://img.shields.io/badge/works-offline-14161a?style=flat-square"></a>
 </p>
 
 <p align="center">
@@ -114,7 +114,7 @@ No. The only network use is the optional update check.
 
 ## Privacy
 
-Project data stays on your computer. There is no telemetry and no account. The only network use is the optional update check, which you can turn off in Settings. Your licence key is checked on your own computer. The free trial keeps two dates on the computer and nothing about you.
+Project data stays on your computer. There is no telemetry and no account. The only network use is the optional update check, which you can turn off in Settings. Your licence key is checked on your own computer. The free trial keeps two dates on the computer and nothing about you. The full list is in [PRIVACY.md](PRIVACY.md).
 
 ## Guides
 
@@ -134,9 +134,9 @@ The studio deployment kit (a settings policy file, an offline installer bundle, 
 
 ## Help
 
-Email atharva.patil.cg@gmail.com. Settings, Licence has a "Copy support info" button that prepares a short summary for your message. It contains no project content and never your licence key. To report a security problem, read [SECURITY.md](SECURITY.md).
+Email atharva.patil.cg@gmail.com. Settings, Licence has a "Copy support info" button that prepares a short summary for your message. It contains no project content and never your licence key. [SUPPORT.md](SUPPORT.md) says where to ask what. To report a security problem, read [SECURITY.md](SECURITY.md). Corrections to the guides are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Outlinedesk is made by Atharva Patil at P4inz Interactive Labs. Copyright P4inz Interactive Labs. All rights reserved.
+Outlinedesk is made by Atharva Patil at P4inz Interactive Labs. Copyright P4inz Interactive Labs. All rights reserved. The terms are in [LICENSE](LICENSE), and the work of others that ships with the app is in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## More from P4INZ
 
